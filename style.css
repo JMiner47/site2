@@ -1,0 +1,345 @@
+body{
+    background-color: #1e1e1e;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+
+body.dark{
+    background-color: #f1f0f0;
+}
+
+head{
+    background-color: rgb(255,200,200);
+    width: 100%;
+    height: 100%;
+    transition: background 0.3s, color 0.3s; /* плавная смена темы */
+}
+
+main{
+    background-color: #614f59;
+    width: 100%;
+    height: 65.625%;
+    display: flex;
+}
+
+
+.main{
+    background-color: #7E6673;
+    width: 99%;
+    height: 480px;
+    display: flex;
+    margin: auto;
+    background-image: url('D:/WEB-Программирование/12.10.2026/evangelion_bg.png');
+    background-size: cover;}
+
+header{
+    background-color: #2E2E2E;
+    width: 100%;
+    height: 55px;
+    display: flex;
+}
+
+header.dark{
+    background-color: #f4f1f1;
+}
+
+
+.header_1{
+    background-color: #FFC0C0;
+    width: 140px;
+    height: 38px;
+    margin: auto;
+    text-align: center;
+    border-radius: 13%;
+}
+
+.btn_1{
+    background-color: #FFC0C0;
+    width: 140px;
+    height: 38px;
+    margin: auto;
+    text-align: center;
+    border-radius: 13%;
+    font-size: 16px;
+    background: #FFC0C0;
+    color: black;
+    cursor: pointer;               /* курсор-«рука» */
+    transition: all 0.2s ease;     /* плавность всех изменений */
+    display: inline-flex;   /* Делает элемент блочным-строчным */
+    align-items: center;    /* Центрирует текст по вертикали */
+    justify-content: center;/* Центрирует текст по горизонтали */
+    text-decoration: none;
+}
+
+/* :hover — когда мышь над кнопкой */
+.btn_1:hover {
+    background: #ff4d4d;
+    transform: scale(1.05);   /* приподнимается */
+    box-shadow: 0 7px 10px rgba(132, 0, 0, 0.415);
+}
+
+/* :active — в момент нажатия */
+.btn_1:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.btn_2{
+    background-color: #CCFFC0;
+    width: 140px;
+    height: 38px;
+    margin: auto;
+    text-align: center;
+    border-radius: 13%;
+    font-size: 16px;
+    background: #CCFFC0;
+    color: black;
+    cursor: pointer;               /* курсор-«рука» */
+    transition: all 0.2s ease;     /* плавность всех изменений */
+    display: inline-flex;   /* Делает элемент блочным-строчным */
+    align-items: center;    /* Центрирует текст по вертикали */
+    justify-content: center;/* Центрирует текст по горизонтали */
+    text-decoration: none;
+}
+
+/* :hover — когда мышь над кнопкой */
+.btn_2:hover {
+    background: #4eff27;
+    transform: scale(1.05);   /* приподнимается */
+    box-shadow: 0 7px 10px rgba(0, 132, 18, 0.415);
+}
+
+/* :active — в момент нажатия */
+.btn_2:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.btn_3{
+    background-color: #C0DBFF;
+    width: 140px;
+    height: 38px;
+    margin: auto;
+    text-align: center;
+    border-radius: 13%;
+    font-size: 16px;
+    background: #C0DBFF;
+    color: black;
+    cursor: pointer;               /* курсор-«рука» */
+    transition: all 0.2s ease;     /* плавность всех изменений */
+    display: inline-flex;   /* Делает элемент блочным-строчным */
+    align-items: center;    /* Центрирует текст по вертикали */
+    justify-content: center;/* Центрирует текст по горизонтали */
+    text-decoration: none;
+}
+
+/* :hover — когда мышь над кнопкой */
+.btn_3:hover {
+    background: #2b87ff;
+    transform: scale(1.05);   /* приподнимается */
+    box-shadow: 0 7px 10px rgba(0, 84, 132, 0.415);
+}
+
+/* :active — в момент нажатия */
+.btn_3:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.btn_4{
+    background-color: #F4C0FF;
+    width: 140px;
+    height: 38px;
+    margin: auto;
+    text-align: center;
+    border-radius: 13%;
+    font-size: 16px;
+    background: #F4C0FF;
+    color: black;
+    cursor: pointer;               /* курсор-«рука» */
+    transition: all 0.2s ease;     /* плавность всех изменений */
+    display: inline-flex;   /* Делает элемент блочным-строчным */
+    align-items: center;    /* Центрирует текст по вертикали */
+    justify-content: center;/* Центрирует текст по горизонтали */
+    text-decoration: none;
+}
+
+/* :hover — когда мышь над кнопкой */
+.btn_4:hover {
+    background: #db25ff;
+    transform: scale(1.05);   /* приподнимается */
+    box-shadow: 0 7px 10px rgba(132, 0, 84, 0.415);
+    
+}
+
+/* :active — в момент нажатия */
+.btn_4:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.btn_theme{
+    /*
+    background-color: #f9f9f9;
+    background: none;
+    color: black;
+    background: #60a5fa;*/
+    background: #424242;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;               /* курсор-«рука» */
+    transition: all 0.2s ease;     /* плавность всех изменений */
+}
+
+.btn_theme.dark{
+    background: #e3e3e3;
+    color: #000;
+}
+
+/* :hover — когда мышь над кнопкой */
+.btn_theme:hover {
+    background: #717171;
+}
+
+.btn_theme.dark:hover {
+    background: #b8b8b8;
+}
+
+/* :active — в момент нажатия */
+.btn_theme:active {
+    box-shadow: none;
+}
+
+.to-top {
+    background: #60a5fa;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.header_logo_space{
+    background-color: #000000;
+    width: 100%;
+    height: 70px;
+    display: flex;
+}
+.header_logo_space.dark{
+    background-color: #bebebe;
+}
+
+.header_logo{
+    background-color: #ffffff;
+    width: 239px;
+    height: 42px;
+    margin: auto;
+    text-align: center;
+    border-radius: 3%;
+}
+
+/*.footer{
+    background-color: #262626;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    font-size: 16px;
+}*/
+
+/* ===== 3. Ссылка ===== */
+/* Обычная ссылка с подчёркиванием при наведении */
+
+/* Ссылка, оформленная как кнопка */
+a.btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #262626;
+    width: 100%;
+    height: 100%;
+}
+
+.footer {
+    background: #262626;
+    color: #d1d5db;
+    padding: 0px 20px 20px;
+    font-size: 16px;
+}
+
+footer.dark{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.footer__container {
+max-width: 1100px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 30px;
+}
+
+.footer__container.dark{
+    color: #000000;
+}
+
+.footer__title {
+color: #fff;
+font-size: 18px;
+margin-bottom: 15px;
+}
+
+.footer__title.dark{
+color: #000;
+}
+
+.footer__list {
+list-style: none;
+}
+
+.footer__list li {
+margin-bottom: 10px;
+}
+
+.footer__link {
+color: #d1d5db;
+text-decoration: none;
+transition: color 0.2s;
+}
+
+.footer__link:hover {
+color: #60a5fa;
+text-decoration: underline;
+}
+
+.footer__link.dark {
+color: #202020;
+}
+
+.footer__link.active {
+color: #60a5fa;
+font-weight: bold;
+}
+
+.footer__bottom {
+max-width: 1100px;
+margin: 0px auto 0;
+padding-top: 20px;
+border-top: 1px solid #374151;
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 10px;
+font-size: 14px;
+}
+
+/* Адаптив: на телефоне — одна колонка по центру */
+@media (max-width: 600px) {
+.footer__container { text-align: center; }
+.footer__bottom { justify-content: center; text-align: center; }
+}
