@@ -30,7 +30,7 @@ main{
     height: 480px;
     display: flex;
     margin: auto;
-    background-image: url('D:/WEB-Программирование/12.10.2026/evangelion_bg.png');
+    background-image: url('./evangelion_bg.png');
     background-size: cover;}
 
 header{
